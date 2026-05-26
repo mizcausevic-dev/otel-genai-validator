@@ -46,7 +46,7 @@
     "lint": "eslint .",
     "test": "vitest run",
     "coverage": "vitest run --coverage",
-    "demo": "tsx src/cli.ts fixtures/dirty-spans.json --summary",
+    "demo": "tsx src/cli.ts fixtures/valid-spans.json --summary",
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
